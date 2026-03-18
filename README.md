@@ -1,45 +1,52 @@
-# Hi, I'm Mikiyas 👋
+# Hi, I'm Mikiyas Dereje 👋
 
-Full-Stack Developer based in Ethiopia 🇪🇹 — I build real-world web applications with clean architecture, intuitive interfaces, and solid backend foundations.
+  **Full-Stack Developer** · Ethiopia 🇪🇹
 
----
+  I design and build production-grade web applications — from normalized database schemas to polished, responsive interfaces. My work spans backend systems (Node.js, PostgreSQL, Redis) and modern frontend stacks (Vue 3, React, Tailwind CSS), with a strong focus on clean architecture, security, and developer experience.
 
-## What I build
+  ---
 
-- **Full-Stack Web Apps** — end-to-end from database schema to pixel-perfect UI
-- **UI/UX Design** — component-driven interfaces built for real users
-- **Automation & Tooling** — background jobs, scheduled tasks, workflow systems
+  ## Featured Project
 
----
+  ### [FlowBit Inventory Platform](https://github.com/mikistack/flowbit-inventory)
 
-## Projects
+  A production-grade, multi-warehouse inventory management system built end-to-end.
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| [FlowBit Inventory](https://github.com/mikistack/flowbit-inventory-) | Multi-warehouse inventory platform with role-based access, barcode operations, purchasing, sales, and reporting | Vue 3 · Node.js · PostgreSQL · Docker |
+  - **Access control** — Role-based permissions with fine-grained resource guards
+  - **Operations** — Purchases, sales with line items, partial payments, warehouse transfers
+  - **Reporting** — Stock valuation, movement history, low-stock alerts
+  - **Infrastructure** — Dockerized, JWT auth with bcrypt-hashed refresh tokens, BullMQ background jobs, Redis caching
 
-*More projects coming.*
+  | Stack | |
+  |---|---|
+  | **Frontend** | Vue 3 · Vite · Pinia · Tailwind CSS · Vee-Validate |
+  | **Backend** | Node.js · Express · Sequelize · PostgreSQL · Redis · BullMQ |
+  | **Ops** | Docker · Docker Compose · GitHub Actions CI |
 
----
+  → [View source](https://github.com/mikistack/flowbit-inventory) · [Portfolio](https://mikistack.github.io)
 
-## Tech stack
+  ---
 
-**Frontend**
-`Vue 3` `React` `Tailwind CSS` `Pinia` `Vite` `Vee-Validate`
+  ## Tech Stack
 
-**Backend**
-`Node.js` `Express` `Sequelize` `PostgreSQL` `Redis` `BullMQ`
+  **Frontend**
+  `Vue 3` `React` `Vite` `Tailwind CSS` `Pinia` `TypeScript`
 
-**Tooling & Ops**
-`Docker` `GitHub Actions` `JWT Auth` `REST APIs`
+  **Backend**
+  `Node.js` `Express` `Sequelize` `PostgreSQL` `Redis` `BullMQ`
 
----
+  **Tooling & Ops**
+  `Docker` `GitHub Actions` `JWT Auth` `REST APIs` `Figma`
 
-## Currently
+  ---
 
-- Building full-stack products and expanding my UI/UX portfolio
-- Open to full-stack, frontend, and UI/UX roles
+  ## Open to Work
 
----
+  I'm actively looking for **full-stack**, **frontend**, and **UI/UX** roles — remote or Ethiopia-based.
 
-*Ethiopia → anywhere.*
+  📫 Reach me via [GitHub](https://github.com/mikistack) or my [portfolio site](https://mikistack.github.io)
+
+  ---
+
+  *Ethiopia → anywhere.*
+  
